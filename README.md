@@ -1,16 +1,35 @@
-## Hi there 👋
+# ¡Hola! 👋 Soy *Josseline Granda*
 
-<!--
-**jjgranda-gif/jjgranda-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Sobre mí
+- 🎓 Estudiante / Desarrolladora / Diseñadora (elige lo que aplique)
+- 🌱 Actualmente aprendiendo: **Html, Css, Js, Python** (o lo que uses)
+- 💡 Intereses: **Diseño UI/UX, Desarrollo Web, Automatización, Programación**
+- 🚀 Busco colaborar en proyectos que impulsen mi aprendizaje y creatividad
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologías y Herramientas
+| Lenguajes | Frontend | Backend | Herramientas |
+|----------|----------|---------|-------------|
+| Python | HTML | Node.js | Git |
+| JavaScript | CSS | PHP | GitHub |
+| C++ | Figma | SQL | VS Code |
+
+---
+
+### 📊 Estadísticas de GitHub
+![Estadísticas](https://github-readme-stats.vercel.app/api?username=TU-USUARIO&show_icons=true&theme=dracula)
+
+![Lenguajes](https://github-readme-stats.vercel.app/api/top-langs/?username=TU-USUARIO&layout=compact&theme=dracula)
+
+---
+
+### 🌐 Conecta conmigo
+- 📩 Email: *tuemail@example.com*
+- 💼 LinkedIn: https://www.linkedin.com/in/TU-USUARIO/
+- 🖼️ Portfolio: https://TU-PORTAFOLIO.com
+
+---
+
+⭐ *Si te interesa mi trabajo, no dudes en dejar una estrella o contactarme.* 😊
+
